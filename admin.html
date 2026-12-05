@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Admin · Flash Family Gardeen Meet 2026</title><link rel="stylesheet" href="/style.css"></head><body>
+<main>
+<section id="login"><h2>Admin Login</h2><form id="lf"><label class="f">Password<input id="pw" type="password" autocomplete="current-password" required></label><p class="err" id="le"></p><button class="btn">Login</button></form></section>
+<div id="dash" hidden>
+<section><h2>FLASH FAMILY GARDEEN MEET 2026 · Registrations</h2><div class="total"><small>TOTAL REGISTRATIONS</small><b id="tot">0</b></div><div class="cards" id="cards"></div>
+<div class="row noprint"><a class="btn" href="/api/admin/export.xlsx">Export Excel</a><a class="btn" href="/api/admin/export.csv">Export CSV</a><button class="btn" id="pr">Print</button><button class="btn" id="lo">Logout</button></div>
+<div class="row noprint"><input id="sa" type="number" min="40" max="100" title="Minimum age for WHITE"><button class="btn" id="sab">Save senior age (WHITE)</button><span id="sm"></span></div></section>
+<section><h2>Volunteers</h2><form id="nv" class="row noprint"><input name="name" placeholder="Volunteer name" required><input name="phone" type="tel" placeholder="Mobile" required><button class="btn">Add volunteer</button></form>
+<p id="vm" class="err noprint"></p><div class="wrap"><table><thead><tr><th>Name</th><th>Mobile</th><th>Registrations</th><th>Status</th><th class="noprint">Actions</th></tr></thead><tbody id="vt"></tbody></table></div></section>
+<section><h2>All Registrations</h2><div class="row noprint"><input id="q" placeholder="Search name or mobile"><select id="cf"><option value="">All colours</option><option>RED</option><option>GREEN</option><option>YELLOW</option><option>BLUE</option><option>WHITE</option></select><select id="vf"></select></div>
+<p id="cnt"></p><div class="wrap"><table><thead><tr><th>#</th><th>Name</th><th>Age</th><th>Contact</th><th>Place</th><th>Colour</th><th>Volunteer</th><th>Registered</th></tr></thead><tbody id="tb"></tbody></table></div></section></div>
+</main><script src="/admin.js"></script></body></html>
